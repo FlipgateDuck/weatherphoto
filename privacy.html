@@ -20,7 +20,7 @@
       <ul>
         <li>You don't give us your name or email. The app makes an anonymous account automatically.</li>
         <li>Your photo is made smaller and its location data is removed on your phone before upload.</li>
-        <li>Your photo is sent to Google to create the weather versions and to check it for inappropriate content. Your rounded location goes to Apple for the forecast.</li>
+        <li>Your photo is sent to Google to create the weather versions and to check it for inappropriate content. Your rounded location goes to Apple for the forecast, and places you search for go to Apple Maps for suggestions.</li>
         <li>Only you can see your photo and its weather versions.</li>
         <li>We don't sell your data, and we don't use it for advertising or tracking.</li>
         <li>You can delete everything at any time in the app: Settings, then Delete my data.</li>
@@ -31,7 +31,7 @@
     <ul>
       <li><strong>Your photo.</strong> The one photo you choose, to show the forecast on it. Before it leaves your phone, the app makes it smaller (at most 1536 pixels on the longest side) and saves it again as a new image, which removes hidden information such as where the photo was taken. Our server also refuses any photo that still contains location information.</li>
       <li><strong>Weather versions of your photo.</strong> The images the app creates from your photo for different weather, such as rain, snow or night.</li>
-      <li><strong>The forecast location.</strong> Either your phone's location, if you allow it, or a place you type. The app rounds it to about 1 kilometre on your phone, so your exact location is never sent or stored. We also keep the place name and its time zone. The app asks for your location only when you tap "Use my location", and never in the background.</li>
+      <li><strong>The forecast location.</strong> Either your phone's location, if you allow it, or a place you search for. The app rounds it to about 1 kilometre on your phone, so your exact location is never sent or stored. We also keep the place name and its time zone. While you search, what you type is sent to Apple Maps to suggest matching places; we don't keep your searches. The app asks for your location only when you tap "Use my location", and never in the background.</li>
       <li><strong>An anonymous account ID.</strong> Created automatically so your photo and settings stay yours between visits. We don't ask for your name, email or phone number.</li>
       <li><strong>Your AI consent.</strong> Whether you agreed to send your photo to the AI service, and when.</li>
       <li><strong>Reports.</strong> If you report an image, we keep which image and the reason you chose.</li>
@@ -44,6 +44,7 @@
       <li><strong>Google (Gemini API)</strong> receives your photo to create its weather versions. This happens only after you agree on the AI consent screen.</li>
       <li><strong>Google (Cloud Vision SafeSearch)</strong> receives your photo and each weather version to check for inappropriate content. Google states that images sent this way are processed in memory, not stored, and not used to train its models.</li>
       <li><strong>Apple (WeatherKit)</strong> receives your rounded location and time zone to provide the forecast. It does not receive your photo.</li>
+      <li><strong>Apple (Maps)</strong> receives what you type when you search for a place, to suggest matching places. It does not receive your photo or your location.</li>
       <li><strong>Supabase</strong> hosts our database and file storage, where your photo, its weather versions and the records above are kept. Your files are private: only your account can see them, through links that expire after an hour.</li>
     </ul>
     <p>These companies act on our behalf to provide the app. We don't sell or rent your information, and we don't share it with advertisers or data brokers.</p>
